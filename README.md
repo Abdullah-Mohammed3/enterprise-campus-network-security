@@ -25,7 +25,7 @@ When a device asks for a password, enter its hostname in lowercase. For example,
 | MLS2 | `mls2` |
 | R1 | `r1` |
 | R2 | `r2` |
-| R3 (Edge) | `r3` |
+| R3 (Edge) | No password |
 
 ## VLAN Addressing
 
